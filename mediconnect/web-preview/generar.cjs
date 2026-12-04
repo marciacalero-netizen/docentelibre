@@ -8,7 +8,7 @@ const SITIO = process.argv[2] === '--sitio';
 // ── SEO: dirección pública de la web (cámbiela si el centro compra un dominio propio y vuelva a generar) ──
 const URL_WEB = 'https://prosalud.mediconnectec.com/';
 // Código de verificación de Google Search Console (método «Etiqueta HTML»: solo el valor de content="…"). Vacío = sin etiqueta.
-const GOOGLE_VERIFY = '';
+const GOOGLE_VERIFY = 'D1oJe9V5xdrN0O3FT4i0-iJMtYM6pZW9uj9iWiFcjFA';
 const DESC = 'Centro médico de especialidades en la Cdla. Las Orquídeas, Guayaquil. Medicina general, ecografía, pediatría, ginecología, odontología, podología y más. Agende su cita por WhatsApp las 24 horas.';
 // Datos estructurados para Google (ficha de centro médico: dirección, horario, teléfono, especialidades)
 const LD = {
