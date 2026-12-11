@@ -26,7 +26,7 @@ const SITE_CONFIG = {
   FORM_ENDPOINT: '',
 
   // URL de compra del libro (Amazon u otra plataforma). Vacío hasta tener el enlace real.
-  BOOK_PURCHASE_URL: '',
+  BOOK_PURCHASE_URL: 'https://amzn.eu/d/062dC1XU',
 
   social: {
     instagram: '',
