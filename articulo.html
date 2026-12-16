@@ -161,7 +161,9 @@
             <time datetime="${article.date}">${formatDate(article.date)}</time>
           </div>
           <div class="article-featured-media">
-            ${placeholderMedia({ label: 'Imagen destacada del artículo', note: 'Pendiente de asignar' })}
+            ${article.image
+              ? `<img src="${article.image}" alt="${article.title}">`
+              : placeholderMedia({ label: 'Imagen destacada del artículo', note: 'Pendiente de asignar' })}
           </div>
         </header>
 

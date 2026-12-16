@@ -162,10 +162,14 @@ function placeholderMedia({ label, note, ratioClass = '' }) {
 }
 
 function articleCardHTML(article) {
+  const thumbSrc = article.thumbImage || article.image;
+  const thumb = thumbSrc
+    ? `<img src="${thumbSrc}" alt="${article.title}" loading="lazy">`
+    : placeholderMedia({ label: 'Imagen del artículo', note: 'Pendiente de asignar' });
   return `
     <a class="article-card" href="articulo.html?slug=${article.slug}" data-reveal>
       <div class="article-thumb">
-        ${placeholderMedia({ label: 'Imagen del artículo', note: 'Pendiente de asignar' })}
+        ${thumb}
       </div>
       <div class="article-body">
         <span class="tag">${categoryLabel(article.category)}</span>

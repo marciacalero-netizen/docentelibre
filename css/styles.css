@@ -676,6 +676,7 @@ form.is-submitted .form-fields { display: none; }
 .article-card .article-thumb {
   aspect-ratio: 16/10;
 }
+.article-card .article-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .article-card .article-body { padding: var(--space-3); display: flex; flex-direction: column; gap: 0.4rem; flex: 1; }
 .article-card h3 { font-size: 1.1rem; margin: 0.2rem 0; }
 .article-card p { color: var(--color-warm-gray); font-size: 0.92rem; flex: 1; }
@@ -812,7 +813,8 @@ form.is-submitted .form-fields { display: none; }
 /* ---- Página de artículo individual ---- */
 .article-header { padding-top: var(--space-5); padding-bottom: var(--space-4); }
 .article-header .article-meta { margin-bottom: var(--space-2); }
-.article-featured-media.media-placeholder { aspect-ratio: 16/8; border-radius: var(--radius-l); margin-top: var(--space-4); }
+.article-featured-media { aspect-ratio: 16/8; border-radius: var(--radius-l); margin-top: var(--space-4); overflow: hidden; }
+.article-featured-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .article-content {
   max-width: 740px;
   margin: 0 auto;

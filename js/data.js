@@ -96,6 +96,7 @@ const ARTICLES = [
     excerpt: 'No todo uso intenso del celular es un problema. Estas son las señales que sí conviene observar con atención.',
     date: '2026-05-24',
     featured: true,
+    image: 'assets/imagenes/articulos/celular-noche-adolescente.jpg',
     content: [
       { type: 'p', text: 'El celular se ha convertido en el nuevo campo de batalla en muchas casas. Pero no toda pantalla encendida es un foco de alarma.' },
       { type: 'h2', text: 'Señales que merecen atención' },
@@ -112,6 +113,8 @@ const ARTICLES = [
     excerpt: 'El agotamiento adolescente se confunde con frecuencia con falta de disciplina. Una mirada distinta puede cambiar la relación.',
     date: '2026-05-10',
     featured: false,
+    image: 'assets/imagenes/articulos/agotamiento-adolescente-destacada.jpg',
+    thumbImage: 'assets/imagenes/articulos/agotamiento-adolescente-cuadro.jpg',
     content: [
       { type: 'p', text: 'Cuando hablamos de agotamiento adolescente no nos referimos a un capricho pasajero, sino a una saturación real: académica, emocional y social.' },
       { type: 'h2', text: 'Un cansancio que no siempre se ve' },
@@ -126,6 +129,7 @@ const ARTICLES = [
     excerpt: 'Poner límites no tiene por qué significar confrontación constante. Algunas claves para acordar en lugar de imponer.',
     date: '2026-04-28',
     featured: false,
+    image: 'assets/imagenes/articulos/madre-hijo-conversacion-celular.jpg',
     content: [
       { type: 'p', text: 'Los límites más sostenibles son los que se construyen en conjunto, no los que se imponen de un día para otro.' },
       { type: 'h2', text: 'De la orden al acuerdo' },
@@ -140,6 +144,7 @@ const ARTICLES = [
     excerpt: 'El tiempo a solas cumple una función clave en la construcción de identidad adolescente. Aquí explicamos por qué.',
     date: '2026-04-15',
     featured: false,
+    image: 'assets/imagenes/articulos/adolescente-tiempo-a-solas.jpg',
     content: [
       { type: 'p', text: 'Encerrarse en su habitación no siempre es una señal de alarma: puede ser parte natural del proceso de individuación.' },
       { type: 'h2', text: 'Un espacio para procesar' },
